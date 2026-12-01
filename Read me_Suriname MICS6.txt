@@ -1,0 +1,33 @@
+In the compressed WINZIP folder you will find the MICS6 datasets for Suriname. Seven SPSS data files were produced, 
+ corresponding to the units of analysis: 
+1. Households - hh.sav 
+2. Household members - hl.sav
+3. Women in reproductive age (15-49 years of age) – wm.sav
+4. Birth history of ever-married Women in reproductive age (15-49 years of age) – bh.sav
+5. Men in reproductive age (15-49 years of age) – mn.sav
+6. Mothers or primary caretakers of children under the age of five – ch.sav
+7. Mothers or primary caretakers of children 5-17 – fs.sav
+
+The characteristics of the data such as sample size, weights, variable labels and information on recoded or imputed variables 
+ can be found within the survey archive which will be made available shortly on http://mics.unicef.org/surveys. 
+ The survey archive will also contain the questionnaires and information on the sampling and implementation of the survey.
+
+Access Conditions:
+Survey datasets are distributed at no cost for legitimate research, with the condition that we receive a description of the objectives 
+ of any research project that will be using the data prior to authorizing their distribution.
+Copies of all reports and publications based on the requested data must be sent to the following:
+
+1. Name: Naomi Caupain,MICS Survey coordinator
+Affiliation: General Bureau of Statistics, Research and Planning
+Address: Klipstenenstraat 5
+         Paramaribo
+         Suriname
+email: n_caupain@hotmail.com
+
+2. Name: Prya Hirasingh, UNICEF M&E Specialist
+Affiliation: UNICEF, Programe Section
+Address: Heerenstraat 17
+         Paramaribo
+         Suriname
+email: phirasingh@unicef.org
+
